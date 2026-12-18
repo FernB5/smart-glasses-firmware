@@ -61,6 +61,10 @@ void handle_stream() {
     client.write(fb->buf, fb->len);
     esp_camera_fb_return(fb);
 
+    // This loop doesn't return to loop() until the app disconnects,
+    // so keep the obstacle sensor and haptics running from here.
+    update_tof_and_haptics();
+
     delay(STREAM_FRAME_DELAY_MS);
   }
 }
