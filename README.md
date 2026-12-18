@@ -57,3 +57,7 @@ The serial monitor (115200 baud) prints the IP address to use in the app.
 - `camera.cpp`: camera init and switching between stream and capture modes
 - `sensors.cpp`: ToF reading and haptic feedback
 - `config.h`: pins, timing, and thresholds
+
+## Credits
+
+Built with Humberto Rodriguez, who worked on the firmware and hardware with me. The app repo above is on his account ([Fizzzn](https://github.com/Fizzzn)), but the app was also a joint effort.
